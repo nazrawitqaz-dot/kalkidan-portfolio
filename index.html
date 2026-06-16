@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kalkidan Abinet – Computer Science Student, Software Developer & Technology Enthusiast at Infolink University College, Ethiopia." />
+  <meta name="keywords" content="Kalkidan Abinet, portfolio, software developer, computer science, Ethiopia, web development" />
+  <meta name="author" content="Kalkidan Abinet" />
+  <meta property="og:title" content="Kalkidan Abinet | Portfolio" />
+  <meta property="og:description" content="Software Developer & CS Student building innovative digital solutions." />
+  <meta property="og:type" content="website" />
+  <title>Kalkidan Abinet | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">KA</span>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>KA<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-container">
+      <div class="hero-text" data-aos="fade-right">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Kalkidan <span class="accent">Abinet</span></h1>
+        <div class="hero-typed-wrapper">
+          <span class="typed-prefix">I am a </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-description">
+          Passionate about crafting elegant software solutions and turning ideas into impactful digital experiences from Ethiopia 🇪🇹
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Hire Me
+          </a>
+          <a href="cv/Kalkidan_Abinet_CV.pdf" class="btn btn-outline" download>
+            <i class="fas fa-download"></i> Download CV
+          </a>
+          <a href="#projects" class="btn btn-ghost">
+            <i class="fas fa-code"></i> View Work
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/" target="_blank" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://t.me/" target="_blank" aria-label="Telegram" class="social-icon"><i class="fab fa-telegram-plane"></i></a>
+          <a href="https://facebook.com/" target="_blank" aria-label="Facebook" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="hero-photo" data-aos="fade-left">
+        <div class="photo-wrapper">
+          <div class="photo-ring ring-1"></div>
+          <div class="photo-ring ring-2"></div>
+          <div class="photo-ring ring-3"></div>
+          <div class="photo-frame">
+            <img src="images/images/photo_2026-06-15_03-16-19.jpg" alt="Kalkidan Abinet" class="profile-img" id="profileImg" />
+            <div class="photo-fallback" id="photoFallback">
+              <span>KA</span>
+            </div>
+          </div>
+          <div class="floating-badge badge-1"><i class="fas fa-code"></i> Developer</div>
+          <div class="floating-badge badge-2"><i class="fas fa-graduation-cap"></i> CS Student</div>
+          <div class="floating-badge badge-3"><i class="fas fa-star"></i> Ethiopia</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#about" class="scroll-indicator">
+        <span>Scroll Down</span>
+        <i class="fas fa-chevron-down bounce"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-col" data-aos="fade-right">
+          <div class="about-img-wrapper">
+            <img src="images/photo_2026-06-15_03-16-19.jpg" alt="Kalkidan Abinet" class="about-img" id="aboutImg" />
+            <div class="about-img-fallback" id="aboutFallback"><span>KA</span></div>
+            <div class="about-img-overlay">
+              <div class="overlay-stats">
+                <div class="stat"><span class="stat-num">3rd</span><span class="stat-label">Year</span></div>
+                <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Projects</span></div>
+                <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Skills</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+          <h3 class="about-subtitle">Computer Science Student & <span class="accent">Software Developer</span></h3>
+          <p class="about-text">
+            My name is <strong>Kalkidan Abinet</strong>. I am currently a <strong>third-year Computer Science student</strong> at <strong>Infolink University College</strong>, Ethiopia. My journey in technology is driven by curiosity and a deep passion for problem-solving.
+          </p>
+          <p class="about-text">
+            I am passionate about <strong>software development</strong>, <strong>web development</strong>, <strong>database systems</strong>, <strong>artificial intelligence</strong>, and <strong>cybersecurity</strong>. I love building solutions that make a real difference in people's lives.
+          </p>
+          <div class="about-mission">
+            <div class="mission-icon"><i class="fas fa-bullseye"></i></div>
+            <div>
+              <h4>My Mission</h4>
+              <p>To become a highly skilled software engineer and contribute innovative digital solutions that positively impact society.</p>
+            </div>
+          </div>
+          <div class="about-info-grid">
+            <div class="info-item"><i class="fas fa-user"></i><span><strong>Name:</strong> Kalkidan Abinet</span></div>
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i><span><strong>Location:</strong> Piassa, Ethiopia</span></div>
+            <div class="info-item"><i class="fas fa-envelope"></i><span><strong>Email:</strong> kalabinet68@gmail.com</span></div>
+            <div class="info-item"><i class="fas fa-phone"></i><span><strong>Phone:</strong> +251994558383</span></div>
+            <div class="info-item"><i class="fas fa-university"></i><span><strong>University:</strong> Infolink University College</span></div>
+            <div class="info-item"><i class="fas fa-book"></i><span><strong>Degree:</strong> BSc Computer Science</span></div>
+          </div>
+          <a href="#contact" class="btn btn-primary mt-20">
+            <i class="fas fa-handshake"></i> Let's Connect
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="education section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Education <span class="accent">Timeline</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline" data-aos="fade-up">
+
+        <div class="timeline-item left">
+          <div class="timeline-dot">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-badge primary">Primary</div>
+            <h3>Negelle Borana Primary School</h3>
+            <span class="timeline-period"><i class="fas fa-calendar-alt"></i> Grades 1 – 5</span>
+            <p>Completed primary education with a strong foundation in mathematics, sciences, and languages. Developed early interest in technology and analytical thinking.</p>
+            <div class="timeline-tags">
+              <span>Primary Education</span>
+              <span>Mathematics</span>
+              <span>Sciences</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-dot">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-badge secondary">Secondary</div>
+            <h3>Kidus Gebriel School</h3>
+            <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Hawassa, Ethiopia</span>
+            <span class="timeline-period"><i class="fas fa-calendar-alt"></i> Grades 6 – 12</span>
+            <p>Completed secondary and preparatory education at Kidus Gebriel School in Hawassa. Excelled in natural sciences, mathematics, and computer studies, preparing for university-level education.</p>
+            <div class="timeline-tags">
+              <span>Secondary Education</span>
+              <span>Preparatory</span>
+              <span>Computer Studies</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item left">
+          <div class="timeline-dot current">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-card glass featured">
+            <div class="timeline-badge accent">Current</div>
+            <div class="current-badge pulse"><i class="fas fa-circle"></i> In Progress</div>
+            <h3>Infolink University College</h3>
+            <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Addis Ababa, Ethiopia</span>
+            <span class="timeline-period"><i class="fas fa-calendar-alt"></i> 3rd Year — BSc Computer Science</span>
+            <p>Currently pursuing a Bachelor of Science in Computer Science. Focused on software engineering, data structures, algorithms, database systems, and web development. Actively working on academic and personal software projects.</p>
+            <div class="timeline-tags">
+              <span>BSc Computer Science</span>
+              <span>Software Engineering</span>
+              <span>Data Structures</span>
+              <span>Algorithms</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid" data-aos="fade-up">
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-code"></i> Programming Languages</h3>
+          <div class="skill-bars">
+            <div class="skill-bar" data-skill="80">
+              <div class="skill-info"><span><i class="fab fa-html5 html-icon"></i> HTML</span><span class="skill-percent">80%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 80%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="75">
+              <div class="skill-info"><span><i class="fab fa-css3-alt css-icon"></i> CSS</span><span class="skill-percent">75%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 75%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="70">
+              <div class="skill-info"><span><i class="fab fa-js-square js-icon"></i> JavaScript</span><span class="skill-percent">70%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 70%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="78">
+              <div class="skill-info"><span><i class="fab fa-python py-icon"></i> Python</span><span class="skill-percent">78%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 78%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="72">
+              <div class="skill-info"><span><i class="fab fa-java java-icon"></i> Java</span><span class="skill-percent">72%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 72%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="65">
+              <div class="skill-info"><span><i class="fas fa-code cpp-icon"></i> C++</span><span class="skill-percent">65%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 65%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-database"></i> Data & Web</h3>
+          <div class="skill-bars">
+            <div class="skill-bar" data-skill="75">
+              <div class="skill-info"><span><i class="fas fa-database db-icon"></i> Database Management</span><span class="skill-percent">75%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 75%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="80">
+              <div class="skill-info"><span><i class="fas fa-table sql-icon"></i> SQL</span><span class="skill-percent">80%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 80%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="76">
+              <div class="skill-info"><span><i class="fas fa-globe web-icon"></i> Web Development</span><span class="skill-percent">76%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 76%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="85">
+              <div class="skill-info"><span><i class="fas fa-puzzle-piece ps-icon"></i> Problem Solving</span><span class="skill-percent">85%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 85%"></div></div>
+            </div>
+            <div class="skill-bar" data-skill="90">
+              <div class="skill-info"><span><i class="fas fa-file-word ms-icon"></i> Microsoft Office</span><span class="skill-percent">90%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="--target: 90%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Skill icons grid -->
+      <div class="skill-icons-grid" data-aos="fade-up">
+        <div class="skill-icon-card glass" data-tooltip="HTML5">
+          <i class="fab fa-html5"></i><span>HTML</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="CSS3">
+          <i class="fab fa-css3-alt"></i><span>CSS</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="JavaScript">
+          <i class="fab fa-js-square"></i><span>JS</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="Python">
+          <i class="fab fa-python"></i><span>Python</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="Java">
+          <i class="fab fa-java"></i><span>Java</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="C++">
+          <i class="fas fa-code"></i><span>C++</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="SQL Database">
+          <i class="fas fa-database"></i><span>SQL</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="Web Development">
+          <i class="fas fa-globe"></i><span>Web Dev</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="Problem Solving">
+          <i class="fas fa-brain"></i><span>Problem Solving</span>
+        </div>
+        <div class="skill-icon-card glass" data-tooltip="Microsoft Office">
+          <i class="fas fa-file-alt"></i><span>MS Office</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-icon">
+            <i class="fas fa-hospital"></i>
+          </div>
+          <div class="project-number">01</div>
+          <h3>Hospital Management System</h3>
+          <p>A comprehensive database system for managing patients, doctors, appointments, and medical records. Streamlines hospital workflows and improves patient care efficiency.</p>
+          <div class="project-tech">
+            <span>Java</span><span>MySQL</span><span>Database</span><span>JDBC</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="View on GitHub"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="project-link project-link-demo" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card glass" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-icon">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <div class="project-number">02</div>
+          <h3>Student Management System</h3>
+          <p>A full-featured system for managing student information, attendance tracking, and academic performance monitoring. Designed to support educators and administrators.</p>
+          <div class="project-tech">
+            <span>Python</span><span>SQLite</span><span>Tkinter</span><span>OOP</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="View on GitHub"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="project-link project-link-demo" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card glass featured-project" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <div class="project-number">03</div>
+          <div class="featured-tag"><i class="fas fa-star"></i> This Project</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A modern, responsive portfolio website built with HTML, CSS, and JavaScript. Features glassmorphism UI, dark/light mode, smooth animations, and a clean professional design.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="View on GitHub"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#home" class="project-link project-link-demo" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="services section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">My <span class="accent">Services</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card glass" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon">
+            <i class="fas fa-globe"></i>
+          </div>
+          <h3>Web Development</h3>
+          <p>Building modern, responsive websites and web applications with clean code, great UX, and cross-browser compatibility.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Responsive Design</li>
+            <li><i class="fas fa-check"></i> Modern UI/UX</li>
+            <li><i class="fas fa-check"></i> HTML, CSS, JS</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Software Development</h3>
+          <p>Designing and developing robust desktop and console applications using Java, Python, and C++ with object-oriented principles.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Java & Python</li>
+            <li><i class="fas fa-check"></i> OOP Design</li>
+            <li><i class="fas fa-check"></i> Clean Architecture</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>Database Design</h3>
+          <p>Designing efficient relational database schemas, writing optimized SQL queries, and managing data integrity and security.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> SQL & MySQL</li>
+            <li><i class="fas fa-check"></i> Schema Design</li>
+            <li><i class="fas fa-check"></i> Query Optimization</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon">
+            <i class="fas fa-file-alt"></i>
+          </div>
+          <h3>Technical Documentation</h3>
+          <p>Creating clear, comprehensive technical documentation, user manuals, and project reports for software systems.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> System Docs</li>
+            <li><i class="fas fa-check"></i> User Manuals</li>
+            <li><i class="fas fa-check"></i> Project Reports</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>Technical Support</h3>
+          <p>Providing reliable technical support, troubleshooting software and hardware issues, and assisting with IT-related tasks.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Troubleshooting</li>
+            <li><i class="fas fa-check"></i> IT Support</li>
+            <li><i class="fas fa-check"></i> Problem Resolution</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section id="achievements" class="achievements section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Milestones</span>
+        <h2 class="section-title">Achievements & <span class="accent">Highlights</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card glass" data-aos="zoom-in" data-aos-delay="0">
+          <div class="achievement-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>Third-Year CS Student</h3>
+          <p>Successfully progressing through BSc Computer Science at Infolink University College with dedication and excellence.</p>
+        </div>
+        <div class="achievement-card glass" data-aos="zoom-in" data-aos-delay="100">
+          <div class="achievement-icon">
+            <i class="fas fa-code-branch"></i>
+          </div>
+          <h3>Academic Projects Completed</h3>
+          <p>Delivered multiple software projects including Hospital and Student Management Systems as part of academic curriculum.</p>
+        </div>
+        <div class="achievement-card glass" data-aos="zoom-in" data-aos-delay="200">
+          <div class="achievement-icon">
+            <i class="fas fa-fire"></i>
+          </div>
+          <h3>Passionate Technology Learner</h3>
+          <p>Consistently learning new technologies and frameworks beyond coursework, staying current with industry trends.</p>
+        </div>
+        <div class="achievement-card glass" data-aos="zoom-in" data-aos-delay="300">
+          <div class="achievement-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Continuous Skill Development</h3>
+          <p>Ongoing commitment to growing technical expertise across web development, programming, databases, and problem solving.</p>
+        </div>
+      </div>
+
+      <!-- Stats Counter -->
+      <div class="stats-row" data-aos="fade-up">
+        <div class="stat-counter glass">
+          <span class="counter" data-target="3">0</span><span class="counter-suffix">rd</span>
+          <p>Year in University</p>
+        </div>
+        <div class="stat-counter glass">
+          <span class="counter" data-target="5">0</span><span class="counter-suffix">+</span>
+          <p>Projects Built</p>
+        </div>
+        <div class="stat-counter glass">
+          <span class="counter" data-target="10">0</span><span class="counter-suffix">+</span>
+          <p>Skills Learned</p>
+        </div>
+        <div class="stat-counter glass">
+          <span class="counter" data-target="100">0</span><span class="counter-suffix">%</span>
+          <p>Dedication</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Let's Work Together</h3>
+          <p>I'm available for internships, freelance work, and full-time opportunities. Feel free to reach out — I'd love to hear from you!</p>
+
+          <div class="contact-items">
+            <div class="contact-item glass">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:kalabinet68@gmail.com">kalabinet68@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:+251994558383">+251 994 558 383</a>
+              </div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h4>Location</h4>
+                <span>Piassa, Gebreal Sefer, Ethiopia</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <h4>Follow Me</h4>
+            <div class="social-links">
+              <a href="https://github.com/" target="_blank" class="social-btn github" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://linkedin.com/" target="_blank" class="social-btn linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://t.me/" target="_blank" class="social-btn telegram" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+              <a href="https://facebook.com/" target="_blank" class="social-btn facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+          </div>
+
+          <!-- Map Placeholder -->
+          <div class="map-placeholder glass">
+            <i class="fas fa-map-marked-alt"></i>
+            <span>Piassa, Gebreal Sefer, Addis Ababa, Ethiopia</span>
+            <a href="https://maps.google.com/?q=Piassa,Addis+Ababa,Ethiopia" target="_blank" class="map-link">
+              <i class="fas fa-external-link-alt"></i> View on Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper" data-aos="fade-left">
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship Opportunity / Project Inquiry" required />
+              <span class="form-error" id="subjectError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Hello Kalkidan, I'd like to discuss..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span id="btnText"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span id="btnLoading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-bracket">&lt;</span>KA<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Kalkidan Abinet — Computer Science Student & Software Developer building the future, one line of code at a time.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Software Dev</a></li>
+            <li><a href="#services">Database Design</a></li>
+            <li><a href="#services">Tech Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <p><i class="fas fa-envelope"></i> kalabinet68@gmail.com</p>
+          <p><i class="fas fa-phone"></i> +251 994 558 383</p>
+          <p><i class="fas fa-map-marker-alt"></i> Piassa, Ethiopia</p>
+          <div class="footer-socials">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://t.me/" target="_blank" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://facebook.com/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Kalkidan Abinet. All rights reserved.</p>
+        <p>Designed & Built with <i class="fas fa-heart" style="color:#e74c3c"></i> in Ethiopia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
